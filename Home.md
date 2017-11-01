@@ -1,4 +1,4 @@
-Welcome to the 17-18Capstone wiki!
+Welcome to the Mech-Apex Zero wiki!
 
 ## **How To Run V&V tests.** 
 1. Clone this repository to your local machine.
