@@ -18,4 +18,7 @@ We are grouping our tests using which component they are testing. We have a play
 ### Scripts: BaseEnemy.cs, RobotEnemy.cs
 ### Test File: BaseEnemyTests.cs
 * **Test 1**: EnemyTakesDamage_PositiveAmount_HealthUpdated()
-            Hello
+
+This test is derived from FR0012, FR0013, FR0014 because the player must be able to damage the enemy and the enemy should lose health when its hit.
+
+
