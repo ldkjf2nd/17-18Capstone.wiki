@@ -23,7 +23,7 @@ Derived from FR0012, FR0013, FR0014 because the player must be able to damage th
 
 * **Test 2**: EnemyHasBaseArmorRating_TakesPositiveDamage_ShouldOnlyTakeHalfTheAmountOfDamageDealt() 
 
-Derived from FR0029. The player will feel more challenged as the progress in the game, while compensating for them having better gear (so they don't kill end game bosses to easily.)
+Derived from FR0029. The player will feel more challenged as they progress in the game, while compensating for them having better gear (so they don't kill end game bosses to easily.)
 
 * **Test 4**: PlayerAppearsOnScreen_EnemyShouldSuccessfullyFindThemOnScreen()
 
