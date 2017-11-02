@@ -10,3 +10,10 @@ Welcome to the Mech-Apex Zero wiki!
 6. Press the play button on the top left to compile all files. 
 7. On the top menu click 'Run' and click the last item 'Run All Tests'.
 8. If by any chance that item is greyed out in the 'BaseEnemyTests.cs', or any test file, make a small change (e.g put a whitespace) and save the file. This should allow you to run the tests now.
+
+# Tests and Requirements.
+We are grouping our tests using which component they are testing. We have a player component, an enemy component, an menu component and game state component. 
+
+## Enemy Component 
+### Scripts: BaseEnemy.cs, RobotEnemy.cs
+### Test File: BaseEnemyTests.cs
