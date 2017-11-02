@@ -26,12 +26,16 @@ Derived from FR0012, FR0013, FR0014 because the player must be able to damage th
 Derived from FR0029. The player will feel more challenged as the progress in the game, while compensating for them having better gear (so they don't kill end game bosses to easily.)
 
 * **Test 4**: PlayerAppearsOnScreen_EnemyShouldSuccessfullyFindThemOnScreen()
+Derived from FR0028. Enemies trying to kill the players avatar will provide a fun challenge to the player. 
 
 * **Test 5**: PlayerAppearsOnScreen_EnemyShouldStartUsingBasicAttack()
+Derived from FR0028, FR0020, FR0021. In order for the player's avatar to die or damaged the enemy has to attack them.
 
 * **Test 6**: EnemyFallsBelow30PercentHP_StartUsingSpecialAttack() 
+Derived from FR0028, FR0020, FR0021. In order for the player's avatar to die or damaged the enemy has to attack them and adding a special attack makes the combat more thrilling. 
 
 * **Test 7**: PlayerReachesCertainArea_ShouldSpawnEnemy()
+Derived from FR0018. 
 
 * **Test 8**: EnemyReaches0HP_ShouldShowDeathAnimation()
 
@@ -42,4 +46,3 @@ Derived from FR0029. The player will feel more challenged as the progress in the
 
 
  
-
