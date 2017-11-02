@@ -43,9 +43,15 @@ Derived from FR0018.
 
 * **Test 8**: EnemyReaches0HP_ShouldShowDeathAnimation()
 
+Derived from FR0030 and FR0031. Death animations are crucial feedback to the player for them to know that an enemy has been defeated.
+
 * **Test 9**: EnemyReaches0HP_ShouldDropScrap_IfThereIsAChance()
 
+Derived from FR0032 and FR0032. Rewarding a player for defeating an enemy is a good way to keep them interested. 
+
 * **Test 10**: RobotEnemyShouldFireProjectileEverySecond()
+
+Derived from FR0028. This was to test how the pattern of a robot enemy should look like when they are attacking a player's avatar.
 
 
 
