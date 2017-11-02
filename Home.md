@@ -19,6 +19,27 @@ We are grouping our tests using which component they are testing. We have a play
 ### Test File: BaseEnemyTests.cs
 * **Test 1**: EnemyTakesDamage_PositiveAmount_HealthUpdated()
 
-This test is derived from FR0012, FR0013, FR0014 because the player must be able to damage the enemy and the enemy should lose health when its hit.
+Derived from FR0012, FR0013, FR0014 because the player must be able to damage the enemy and the enemy should lose health when its hit.
 
+* **Test 2**: EnemyHasBaseArmorRating_TakesPositiveDamage_ShouldOnlyTakeHalfTheAmountOfDamageDealt() 
+
+Derived from FR0029. The player will feel more challenged as the progress in the game, while compensating for them having better gear (so they don't kill end game bosses to easily.)
+
+* **Test 4**: PlayerAppearsOnScreen_EnemyShouldSuccessfullyFindThemOnScreen()
+
+* **Test 5**: PlayerAppearsOnScreen_EnemyShouldStartUsingBasicAttack()
+
+* **Test 6**: EnemyFallsBelow30PercentHP_StartUsingSpecialAttack() 
+
+* **Test 7**: PlayerReachesCertainArea_ShouldSpawnEnemy()
+
+* **Test 8**: EnemyReaches0HP_ShouldShowDeathAnimation()
+
+* **Test 9**: EnemyReaches0HP_ShouldDropScrap_IfThereIsAChance()
+
+* **Test 10**: RobotEnemyShouldFireProjectileEverySecond()
+
+
+
+ 
 
