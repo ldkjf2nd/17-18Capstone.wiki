@@ -14,7 +14,7 @@ Welcome to the Mech-Apex Zero wiki!
 ## Tests and Requirements.
 We are grouping our tests using which component they are testing. We have a player component, an enemy component, an menu component and game state component. 
 
-## Enemy Component 
+* ## Enemy Component 
 ### Scripts: BaseEnemy.cs, RobotEnemy.cs
 ### Test File: BaseEnemyTests.cs
 * **Test 1**: EnemyTakesDamage_PositiveAmount_HealthUpdated()
