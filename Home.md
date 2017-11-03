@@ -284,7 +284,7 @@ Observe level complete.
 Observe loading new level.
 (Expect fail, not implemented)
 
-* **STest9**: Player Level Test
+* **STest10**: Player Level Test
 Derived from FR0018, FR0019 to test the player can play a game level.
 
 Play Scenario in unity.
