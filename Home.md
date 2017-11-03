@@ -24,35 +24,35 @@ Derived from FR0012, FR0013, FR0014 because the player must be able to damage th
 
 * **Test 2**: EnemyHasBaseArmorRating_TakesPositiveDamage_ShouldOnlyTakeHalfTheAmountOfDamageDealt() 
 
-Derived from FR0029. The player will feel more challenged as they progress in the game, while compensating for them having better gear (so they don't kill end game bosses to easily.)
+Derived from FR0030. The player will feel more challenged as they progress in the game, while compensating for them having better gear (so they don't kill end game bosses to easily.)
 
-* **Test 4**: PlayerAppearsOnScreen_EnemyShouldSuccessfullyFindThemOnScreen()
+* **Test 3**: PlayerAppearsOnScreen_EnemyShouldSuccessfullyFindThemOnScreen()
 
-Derived from FR0028. Enemies trying to kill the players avatar will provide a fun challenge to the player. 
+Derived from FR0029. Enemies trying to kill the players avatar will provide a fun challenge to the player. 
 
-* **Test 5**: PlayerAppearsOnScreen_EnemyShouldStartUsingBasicAttack()
+* **Test 4**: PlayerAppearsOnScreen_EnemyShouldStartUsingBasicAttack()
 
-Derived from FR0028, FR0020, FR0021. In order for the player's avatar to die or damaged the enemy has to attack them.
+Derived from FR0029, FR0020, FR0021, FR0036, and FR0037. In order for the player's avatar to die or damaged the enemy has to attack them.
 
-* **Test 6**: EnemyFallsBelow30PercentHP_StartUsingSpecialAttack() 
+* **Test 5**: EnemyFallsBelow30PercentHP_StartUsingSpecialAttack() 
 
-Derived from FR0028, FR0020, FR0021. In order for the player's avatar to die or damaged the enemy has to attack them and adding a special attack makes the combat more thrilling. 
+Derived from FR0029, FR0020, FR0021, FR0036, and FR0037. In order for the player's avatar to die or damaged the enemy has to attack them and adding a special attack makes the combat more thrilling. 
 
-* **Test 7**: PlayerReachesCertainArea_ShouldSpawnEnemy()
+* **Test 6**: PlayerReachesCertainArea_ShouldSpawnEnemy()
 
 Derived from FR0018. 
 
-* **Test 8**: EnemyReaches0HP_ShouldShowDeathAnimation()
+* **Test 7**: EnemyReaches0HP_ShouldShowDeathAnimation()
 
 Derived from FR0030 and FR0031. Death animations are crucial feedback to the player for them to know that an enemy has been defeated.
 
-* **Test 9**: EnemyReaches0HP_ShouldDropScrap_IfThereIsAChance()
+* **Test 8**: EnemyReaches0HP_ShouldDropScrap_IfThereIsAChance()
 
-Derived from FR0032 and FR0032. Rewarding a player for defeating an enemy is a good way to keep them interested. 
+Derived from FR0031 and FR0032. Rewarding a player for defeating an enemy is a good way to keep them interested. 
 
-* **Test 10**: RobotEnemyShouldFireProjectileEverySecond()
+* **Test 9**: RobotEnemyShouldFireProjectileEverySecond()
 
-Derived from FR0028. This was to test how the pattern of a robot enemy should look like when they are attacking a player's avatar.
+Derived from FR0029. This was to test how the pattern of a robot enemy should look like when they are attacking a player's avatar.
 
 
 
