@@ -20,7 +20,7 @@ We are grouping our tests using which component they are testing. We have a play
 ### Attached Scene: RobotEnemy.unity
 * **Test 1**: EnemyTakesDamage_PositiveAmount_HealthUpdated()
 
-Derived from FR0012, FR0013, FR0014 because the player must be able to damage the enemy and the enemy should lose health when its hit.
+Derived from FR0012, FR0013, FR0014 because the player must be able to damage the enemy and the enemy should lose health when it is hit.
 
 * **Test 2**: EnemyHasBaseArmorRating_TakesPositiveDamage_ShouldOnlyTakeHalfTheAmountOfDamageDealt() 
 
@@ -65,24 +65,24 @@ Derived from FR0026. This was to test if the enemies can spawn so that they will
 
 * **Test 11**: PlayerTakesDamage_PositiveAmount_HealthUpdated()
 
-Derived from FR015, FR020, and FR021. This was to test if Player health will be updated correctly when player takes damage.
+Derived from FR015, FR0020, and FR021. This was to test if Player health will be updated correctly when player takes damage.
 
 * **Test 12**: PlayerTakesFatalDamage_isPlayerDeadBoolSetToTrue()
 
-Derived from FR026. This was to test if the player takes damage that results in health being 0, the player will be set to dead.
+Derived from FR0026. This was to test if the player takes damage that results in health being 0, the player will be set to dead.
 
 * **Test 13**: PlayerTakesDamage_NegativeAmount_HealthShouldNotUpdate()
 
-Derive from FR015, FR020, and FR021. This was to test if Player health will not update if damage values are not valid.
+Derive from FR0015, FR0020, and FR0021. This was to test if Player health will not update if damage values are not valid.
 
 * **Test 14**: 
 PlayerTakesDamage_PostitiveAmount_GreaterThanCurrentHealth_HealthShouldNotGoBelow0()
 
-Derive from FR015, FR020, and FR021. This was to test if player health will force update to 0 if the damage will result in a health below 0.
+Derive from FR0015, FR0020, and FR0021. This was to test if player health will force update to 0 if the damage will result in a health below 0.
 
 * **Test 15**:  PlayerPicksUpNewWeapon_EquipPickpedUpWeapon()
 
-Derive from FR005, FR007, FR010, and FR027.  This was to test if player equips the same weapon that was picked up.
+Derive from FR005, FR007, FR010, and FR0027.  This was to test if player equips the same weapon that was picked up.
 
 * **Test 16**: PlayerInteractsWithItem_GiveFeedback_ApplyItemsModifiers()
 
@@ -113,63 +113,63 @@ Derived from FR 0014. This was to test if Player can perform combination attack 
 
 * **Test 23**: PlayerReaches0HP_ShowDeathAnimation()
 
-Derived from FR021, FR020
+Derived from FR0021, FR0020
 
 ***Test24**:PlayerPressesButtonToInteractWithGundamGear_ShowAppropraiteAnimation_AssocatiatedWithInteraction()
 
-Derived from FR005, FR007, FR010, and FR027.
+Derived from FR0005, FR0007, FR0010, and FR0027.
 
 * **Test 25**:AddPlayerHorizontalMovement() 
 
-Derived from FR001, FR002. The player should be able to move in either direction on the x axis
+Derived from FR0001, FR0002. The player should be able to move in either direction on the x axis
 
 * **Test 26**: AddPlayerHorizontalMovementBoundaryTest()
 
-Derived from FR001, FR002. 
+Derived from FR0001, FR0002. 
 
 * **Test 27**:AddPlayerHorizontalMovementSpeedLimitTest()
 
-Derived from FR001, FR002. This tests if the player is within the speed limit
+Derived from FR0001, FR0002. This tests if the player is within the speed limit
 
 * **Test 28**:AddPlayerHorizontalMovementOverSpeedLimitTest()
 
-Derived from FR001, FR002. This tests if the player is over the speed limit
+Derived from FR0001, FR0002. This tests if the player is over the speed limit
  
 * **Test 29**:AddPlayerHorizontalMovementSpeedLimitBoundaryTest()
 
-Derived from FR001, FR002. This tests if overflow affects the results 
+Derived from FR0001, FR0002. This tests if overflow affects the results 
 
 * **Test 30**:PlayerFlipInitiate()
 
-Derived from FR001, FR002. The player should be able to flip the direction his character is facing
+Derived from FR0001, FR0002. The player should be able to flip the direction his character is facing
 
 * **Test 31**:characterJumpInitiate()
 
-Derived from FR003. This will test if the player can jump
+Derived from FR0003. This will test if the player can jump
 
 * **Test 32**:dashTest()
 
-Derived from FR007. This will test if the player can dash 
+Derived from FR0007. This will test if the player can dash 
 
 * **Test 33**:checkIfDoubleAttack()
 
-Derived from FR022 FR014. This will test if the player can double attack
+Derived from FR0022 FR0014. This will test if the player can double attack
 
 * **Test 34**:isDead(). This will test if the player is dead
 
-Derived from FR021, FR020
+Derived from FR0021, FR0020
 
 * **Test 35**:boostJump()
 
-Derived from FR008 FR003. This will test if the player can boost jump
+Derived from FR0008 FR0003. This will test if the player can boost jump
 
 * **Test 36**:canTripleAtk()
 
-Derived from FR006 FR014. This will test if the player can triple attack
+Derived from FR0006 FR0014. This will test if the player can triple attack
 
 * **Test 37**:isCombo()
 
-Derived from FR014
+Derived from FR0014
 
 * ## ItemMenu
 ### Scripts: ItemMenu.cs
@@ -178,32 +178,117 @@ Derived from FR014
 
 * **Test 38**: ItemMenu_open()
 
-Derived from FR008. In order to view the item menu.
+Derived from FR0008. In order to view the item menu.
 
 * **Test 39**: ItemMenu_close()
 
-Derived from FR008. In order to close the item menu
+Derived from FR0008. In order to close the item menu
 
 * **Test 40**: showItems_on()
 
-Derived from FR008 and FR009. This was to test if the player can highlight the item and check the details of the item.
+Derived from FR0008 and FR009. This was to test if the player can highlight the item and check the details of the item.
 
 * **Test 41**: showItems_off()
 
-Derived from FR008 and FR009. This was to test if the player close the details page of the item.
+Derived from FR0008 and FR0009. This was to test if the player close the details page of the item.
 
 * **Test 42**: ItemMenuPressed_ShowGearStatus()
 
-Derived from FR007. In order to display gear status.
+Derived from FR0007. In order to display gear status.
 
 * **Test 43**: ItemMenuPressed_ShowAvatarStatus()
 
-Derived from FR006. In order to display avatar’s status.
+Derived from FR0006. In order to display avatar’s status.
 
 
-## **How To Run V&V tests (Unit Test)** 
+## **How To Run V&V tests (Scenario Tests)** 
 Game must be tested using the unity play game function. 
 1. Double click Level1.unity in Assets/Scenes/ to load scene.
 2. Click play button of Unity client to play scenario
 3. Click play button again to exit scenario.
 4. Repeat 2 and 3 to rest scenario for other tests.
+
+* **STest1**: Menu navigation Test
+Derived from FR0012, FR0013, FR0014 to test the in game functionality of the menus.
+
+Play scenario in unity, press ESC key to open pause menu. 
+Click on item menu to view items. 
+Click back menu to pause menu. 
+Click status menu to view status.
+Return to pause, hit ESC key again to unpause.
+(Expect Fail, Not implemented)
+
+* **STest2**: Main Menu Navigation Test
+Derived from FR0012, FR0013, FR0014 to test the in game functionality of the menus.
+
+Play scenario in unity, press ESC key to open pause menu. 
+Click return to main menu to transition to main menu.
+(Expect Fail, Not implemented)
+
+* **STest3**: Main Menu Exit Game Test
+Derived from FR0023 to test the function of Exit Games.
+
+Play scenario in unity, press ESC key to open pause menu. 
+Click return to main menu to transition to main menu.
+Click Exit Game to terminate session.
+(Expect Fail, Not implemented)
+
+* **STest4**: Player Movement Test
+Derived from FR0001, FR0002 to test the player’s horizontal movement.
+
+Play scenario in unity.
+Press A and D key, or Left and Right key to move in the left or right direction respectively. 
+Observe the player avatar move positions on the screen in response to the directional input.
+Observe the avatar animation and facing direction changes while moving.
+
+* **STest5**: Player Jump Test
+Derived from FR0003, FR0004 to test the player’s jump.
+
+Play scenario in unity.
+Press Spacebar to jump.
+Observe that the avatar moves upward.
+Observe that the avatar slowly falls back down.
+Observe the avatar animation changes accordingly from idle.
+
+* **STest6**: Player Free Motion Test
+Derived from FR0001, FR0002, FR0003, FR0004 to test the player’s movement and ensure that different movement systems work properly together.
+
+Play Scenario in unity.
+Press Spacebar to jump.
+Press any combination of direction keys and spacebar.
+Observe that the avatar does animation remains as jump while in air. (Fail, constraint not implemented)
+Observes that the avatar can change facing direction and position while in air.
+
+* **STest7**: Player Melee Attack Test
+Derived from FR0012, FR0014 to test the player attack capabilities.
+
+Play Scenario in unity.
+Press left mouse button(control subject to change) and observe the attack animation.
+Press left mouse button in three quick succession and observe basic combination attack. (Expect fail, not implemented)
+
+* **STest8**: Player Ranged Attack Test
+Derived from FR0013 to test the player attack capabilities.
+
+Play Scenario in unity.
+Press right mouse button(control subject to change) and observe the attack animation.
+(Expect fail, not implemented)
+
+* **STest9**: Player Level Test
+Derived from FR0018, FR0019 to test the player can play a game level.
+
+Play Scenario in unity.
+Progress the level by heading towards the right.
+Defeat enemies.
+Defeat the boss by the end of level.
+Observe level complete.
+Observe loading new level.
+(Expect fail, not implemented)
+
+* **STest9**: Player Level Test
+Derived from FR0018, FR0019 to test the player can play a game level.
+
+Play Scenario in unity.
+Enter main menu. (not implemented)
+Click select level.
+Choose any available level and complete.
+(Expect fail, not implemented)
