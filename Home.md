@@ -54,6 +54,8 @@ Derived from FR0031 and FR0032. Rewarding a player for defeating an enemy is a g
 
 Derived from FR0029. This was to test how the pattern of a robot enemy should look like when they are attacking a player's avatar.
 
+* **Test 10**: enemySpawnTesting()
 
+Derived from FR0026. This was to test if the enemies can spawn so that they will try to attack the player.
 
  
