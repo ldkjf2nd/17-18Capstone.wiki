@@ -12,7 +12,7 @@ Welcome to the Mech-Apex Zero wiki!
 8. If by any chance that item is greyed out in the 'BaseEnemyTests.cs', or any test file, make a small change (e.g put a whitespace) and save the file. This should allow you to run the tests now.
 
 ## Tests and Requirements.
-We are grouping our tests using which component they are testing. We have a player component, an enemy component, a menu component and game state component. 
+We are grouping our tests using which component they are testing. We have a player component, an enemy component and a menu component. 
 
 * ## Enemy Component 
 ### Scripts: BaseEnemy.cs, RobotEnemy.cs
@@ -171,7 +171,7 @@ Derived from FR0006 FR0014. This will test if the player can triple attack
 
 Derived from FR0014
 
-* ## ItemMenu
+* ## Item Component
 ### Scripts: ItemMenu.cs
 ### Test File: ItemMenuTest.cs
 ### Attached Scene: N/A
