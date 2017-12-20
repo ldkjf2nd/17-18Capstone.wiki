@@ -35,5 +35,7 @@ We use an array to synchronize his moves and because order in this case matters.
 
 
 ## Shop Manager
-*allows any script to buy an Item by passing it an item 
-
+*allows any script to buy an Item by passing it the Object Item and calling buyItem(). 
+*An item contains  a string name, int cost, string type, model and text. 
+*this allows us to easily create new item triggers all which will use buyItem(). 
+* very scalable 
