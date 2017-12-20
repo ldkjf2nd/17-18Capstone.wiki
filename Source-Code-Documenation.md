@@ -21,6 +21,7 @@ Our StartDialogue (Dialogue dialogue) passes in a Dialogue because it allows  us
 
 ## PlayerController
 * controls GW
+I'll be honest there are some questionable design choices in here, this was the first script written and I've gotten much better since. Our code here at the beginning was a lot cleaner but for unit testing we hacked our code and created many easily to read functions. The advantage here is ease of reading and debugging. I'm aware that you shouldn't have frame rate dependent physics and you should have all physic's related activity within fixed update, in order to negate and physics bugs the frame rate is capped at 60. The game doesn't have high cpu cost so constant 60 is likely. The upside to this is it makes debugging code a lot easier and we don't have to synchronize the the game frames and physics frames. However next time, I would not implement it this way and I would use less void functions so I can reuse code. 	
 ## EnemyController
 * controls GE
 ## fireDinoController
