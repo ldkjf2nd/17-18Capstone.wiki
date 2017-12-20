@@ -12,8 +12,9 @@ Our StartDialogue (Dialogue dialogue) passes in a Dialogue because it allows  us
 
 
 ## SoundManagerScript
-* has all sound and bgm files stored in a array 
+* has a public array of sounds and array of bgm, allow us to use unity's UI to drag and drop sound and bgm music. It also allows adding and removing sounds easy. You don't have to edit your script and constantly changing array size and setting a sound clip to a index within an array
 * Allows us to not have to attach the same sounds to every object and many different objects can access the same sounds 
+we use switch/case statements because it allows us to setup a soundboard so we don't have to pass in a sound clip but rather a string which lets us play the sound we want. This lets us not have to remember the Array index for sound and to have all the sounds clips already attached to the script.
 
 ## Game Manager 
 * controls levels and re-spawn point 
