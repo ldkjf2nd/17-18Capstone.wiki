@@ -8,7 +8,7 @@ Below you will find the folder structure identical to the one in Unity. It will 
   * **Fonts**
     * Contains the font used the menu called Jupiter.
   * **Icons** 
-    * Contains the heart icon to be used later in the project.\
+    * Contains the heart icon to be used later in the project.
   * **Materials** 
     * Contains for our environments for example a hard wall or a bouncy wall. Also contains materials for UI elements like a slider knob and slider fill.
   * **Menu** 
