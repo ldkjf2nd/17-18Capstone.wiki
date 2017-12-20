@@ -28,10 +28,14 @@ We use co-routines when we need to delay or there when things take time.
 
 Most of the Controllers are very similar to this so I won't go in detail with the others.
 
+I will probably re-implement many features. Next time I would create a object Character which will have all the public variables associated to a character (jumpForce, moveForce, Health) and their utility functions. The controller will than  create an instance of a character. So I don't have to duplicate code within the other controllers. 
+
 ## fireDinoController
 * controls mattrex
 each of his attacks are a co-routine because we require synchronization. 
 We use an array to synchronize his moves and because order in this case matters. It allows us to loop through all his moves.
+
+If I could change things now I would have probably use a switch/chase for choosing moves so I can have on function choose move. There by only having one if statement within update. When going through I thought I would have multiple conditions for attack such as jumping and attacking therefore I had many booleans, next time, I will only use one boolean for inAction. I released now that their are animations for each move so concurrent conditions aren't likely.
 
 
 ## Shop Manager
