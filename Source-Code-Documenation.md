@@ -35,7 +35,7 @@ I will re-implement/refactor many features. Next time I would create a object Ch
 each of his attacks are a co-routine because we require synchronization. 
 We use an array to synchronize his moves and because order in this case matters. It allows us to loop through all his moves.
 
-If I could change things now I would have probably use a switch/case for choosing moves so I can have one function choose move. There by only having one if statement within update. When going through I thought I would have multiple conditions for attack such as jumping and attacking therefore I had a separate Boolean for each attack, next time, I will only use one Boolean for inAction. I realized now that their are animations for each move so concurrent conditions aren't likely.
+If I could change things now I would have probably use a switch/case for choosing moves so I can have one function choose move, there by only having one if statement within update. When going through I thought I would have multiple conditions for attack such as jumping and attacking therefore I had a separate Boolean for each attack, next time, I will only use one Boolean for inAction. I realized now that their are animations for each move so concurrent conditions aren't likely.
 
 
 ## Shop Manager
