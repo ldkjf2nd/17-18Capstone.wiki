@@ -24,11 +24,11 @@ Our StartDialogue (Dialogue dialogue) passes in a Dialogue because it allows  us
 
 I'll be honest there are some questionable design choices in here, this was the first script written and I've gotten much better since then. Our code here at the beginning was a lot cleaner but for unit testing we hacked our code and created many easily to read functions. The advantage here is ease of reading and debugging. I'm aware that you shouldn't have frame rate dependent physics and you should have all physic's related activity within fixed update. In order to negate and physics bugs the frame rate is capped at 60. The game doesn't have high cpu cost so constant 60 is likely. The upside to this is it makes debugging code a lot easier and we don't have to synchronize the the game frames and physics frames. However next time, I would not implement it this way and I would use less void functions so I can reuse code. 	
 
-We use co-routines when we need to delay or there when things take time.
+We use co-routines when we need to delay or when there are things that take time.
 
 Most of the Controllers are very similar to this so I won't go in detail with the others.
 
-I will probably re-implement many features. Next time I would create a object Character which will have all the public variables associated to a character (jumpForce, moveForce, Health) and their utility functions. The controller will than  create an instance of a character. So I don't have to duplicate code within the other controllers. 
+I will re-implement/refactor many features. Next time I would create a object Character which will have all the public variables associated to a character (jumpForce, moveForce, Health) and their utility functions. The controller will than  create an instance of a character. So I don't have to duplicate code within the other controllers. 
 
 ## fireDinoController
 * controls mattrex
