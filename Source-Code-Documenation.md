@@ -34,4 +34,6 @@ each of his attacks are a co-routine because we require synchronization.
 We use an array to synchronize his moves and because order in this case matters. It allows us to loop through all his moves.
 
 
-## ShopManager
+## Shop Manager
+*allows any script to buy an Item by passing it an item 
+
