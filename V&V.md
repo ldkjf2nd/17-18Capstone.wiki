@@ -8,7 +8,7 @@ Welcome to the Mech-Apex Zero wiki!
 4. Within Test Runner select PlayMode and click Run All.
 
 ## Tests and Requirements.
-We are grouping our tests using which component they are testing. We have a player component, an enemy component and a menu component. 
+The test that have been created are to verify the correctness and behavior of our program with regards to the our requirements document. We are grouping our tests using which component they are testing. We have a player component, an enemy component and a menu component. 
 
 * ## Enemy Component 
 ### Scripts: BaseEnemy.cs, RobotEnemy.cs
