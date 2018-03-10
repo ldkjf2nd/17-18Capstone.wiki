@@ -242,6 +242,47 @@ Derived from FR0028, FR0030, FR0031. Test for hit property against player.
 
 Derived from FR0028. Test for attack player.
 
+* ## Other Unit Testing Components
+### Scripts: ApplicationManager.cs, ArmourTrigger.cs, AttackDetection.cs, BossDoor.cs, BossTrigger.cs, cameraScript.cs, Controller.cs, DeathTrigger.cs, DialogueManager.cs
+### Test File: LogicTest.cs
+### Attached Scene: N/A
+
+* **Test 55**: quit() (test of ApplicationManager.Quit())
+
+Derived from FR0025. Test for method to close application.
+
+* **Test 56**: AmrOTE2DTest() (ArmourTrigger.OnTriggerEnter2D())
+
+Derived from FR0005, FR0008, FR0009, FR0010. Test for method of interacting with items.
+
+* **Test 57**: Att0TE2DTest() (AttackDetection.OnTriggerEnter2D())
+
+Derived from FR0028. Test for raising flag when attacking.
+
+* **Test 58**: BDFixedUpdateTest() (BossDoor.FixedUpdate())
+
+Derived from FR0028, FR0030, FR0031, FR0032. Test update method for boss door.
+
+* **Test 59**: BDOnCollisionEnter2DTest() (BossDoor.OnCollisionEnter2D())
+
+Derived from FR0028, FR0030, FR0031, FR0032. Test for detection method if player is at boss door.
+
+* **Test 60**: BTFixedUpdateTest() (BossTrigger.FixedUpdateTest())
+
+Derived from FR0028, FR0030, FR0031, FR0032. Test for boss fight trigger method.
+
+* **Test 61**: cSLateUpdateTest() (cameraScript.LateUpdateTest())
+
+Test for camera position updates.
+
+* **Test 62**: DTOTE2DTest() (DeathTrigger.OnTriggerEnter2D())
+
+Derived from FR0028. Test for death trigger.
+
+* **Test 63**: DialogueManagerTest() (DialogueManager.UpDate())
+
+Test for dialogue story display methods.
+
 ## **How To Run V&V tests (Scenario Tests)** 
 Game must be tested using the unity play game function. 
 1. Double click Level1.unity in Assets/Scenes/ to load scene.
