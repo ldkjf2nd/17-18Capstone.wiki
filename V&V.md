@@ -378,46 +378,64 @@ Choose any available level and complete.
 
 
 * **STest11**: EnemyTakesDamage_PositiveAmount_HealthUpdated()
-Derived from 
+
+
+Derived from FR0014, FR0019. The system is able to calculate the damage and updates the health accordingly.
 
 * **STest12**: Character_Health_recovery()
-Derived from 
+
+
+Derived from FR005. The health recovery item is used when key 'Q' is pressed.
 
 * **STest13**: Character_Fire_Bullet()
-Derived from
+
+
+Derived from FR0012. The player performs a ranged attack (fires bullet) when key 'O' is pressed.
 
 * **STest14**: Character_Combo_Attack()
-Derived from 
+
+Derived from FR0013. The player performs selected combo attack accordingly.
 
 * **STest15**: Character_Flip()
+
 Derived from 
 
 * **STest16**: Character_Walk_Right_Facing_Right()
+
 Derived from
 
 * **STest17**: Character_Walk_Left_Facing_Right() 
+
 Derived from
 
 * **STest18**:  Character_Walk_Right_Facing_Left()
+
 Derived from
 
 * **STest19**:  Character_Walk_Left_Facing_left() 
+
 Derived from 
 
 * **STest20**:  Character_Jump()
+
 Derived from 
 
 * **STest21**: walkPlayer_Test() 
+
 Derived from 
 
 * **STest22**:  death_Test() 
+
 Derived from 
 
 * **STest23**:   waitForHitstun_Test()
+
 Derived from 
 
 * **STest24**:  doubleDashRight_Test()
+
 Derived from 
 
 * **STest25**:  doubleDashLeft_Test()
+
 Derived from 
