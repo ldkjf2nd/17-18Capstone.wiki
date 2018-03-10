@@ -371,7 +371,53 @@ Observe loading new level.
 Derived from FR0018, FR0019 to test the player can play a game level.
 
 Play Scenario in unity.
-Enter main menu. (not implemented)
+Enter the main menu. (not implemented)
 Click select level.
 Choose any available level and complete.
 (Expect fail, not implemented)
+
+
+* **STest11**: EnemyTakesDamage_PositiveAmount_HealthUpdated()
+Derived from 
+
+* **STest12**: Character_Health_recovery()
+Derived from 
+
+* **STest13**: Character_Fire_Bullet()
+Derived from
+
+* **STest14**: Character_Combo_Attack()
+Derived from 
+
+* **STest15**: Character_Flip()
+Derived from 
+
+* **STest16**: Character_Walk_Right_Facing_Right()
+Derived from
+
+* **STest17**: Character_Walk_Left_Facing_Right() 
+Derived from
+
+* **STest18**:  Character_Walk_Right_Facing_Left()
+Derived from
+
+* **STest19**:  Character_Walk_Left_Facing_left() 
+Derived from 
+
+* **STest20**:  Character_Jump()
+Derived from 
+
+* **STest21**: walkPlayer_Test() 
+Derived from 
+
+* **STest22**:  death_Test() 
+Derived from 
+
+* **STest23**:   waitForHitstun_Test()
+Derived from 
+
+* **STest24**:  doubleDashRight_Test()
+Derived from 
+
+* **STest25**:  doubleDashLeft_Test()
+Derived from 
