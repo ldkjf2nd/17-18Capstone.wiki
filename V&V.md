@@ -380,62 +380,60 @@ Choose any available level and complete.
 * **STest11**: EnemyTakesDamage_PositiveAmount_HealthUpdated()
 
 
-Derived from FR0014, FR0019. The system is able to calculate the damage and updates the health accordingly.
+Derived from FR0014, FR0019. The system is able to calculate the damage and updates the health accordingly. Expect pass. 
 
 * **STest12**: Character_Health_recovery()
 
-
-Derived from FR005. The health recovery item is used when key 'Q' is pressed.
+Derived from FR005. The health recovery item is used when key 'Q' is pressed. Expect pass. 
 
 * **STest13**: Character_Fire_Bullet()
 
-
-Derived from FR0012. The player performs a ranged attack (fires bullet) when key 'O' is pressed.
+Derived from FR0012. The player performs a ranged attack (fires bullet) when key 'O' is pressed. Expect pass. 
 
 * **STest14**: Character_Combo_Attack()
 
-Derived from FR0013. The player performs selected combo attack accordingly.
+Derived from FR0013. The player performs selected combo attack accordingly. 
 
 * **STest15**: Character_Flip()
 
-Derived from 
+Derived from FR001, FR002. The avatar's sprite is flipped facing different directions. 
 
 * **STest16**: Character_Walk_Right_Facing_Right()
 
-Derived from
+Derived from FR001, FR002. The avatar's sprite is facing different right towards right directions. 
 
 * **STest17**: Character_Walk_Left_Facing_Right() 
 
-Derived from
+Derived from FR001, FR002.The avatar's sprite is facing different right towards right directions. Expect fail. 
 
 * **STest18**:  Character_Walk_Right_Facing_Left()
 
-Derived from
+Derived from FR001, FR002.The avatar's sprite is facing different left towards right directions. Expect fail. 
 
 * **STest19**:  Character_Walk_Left_Facing_left() 
 
-Derived from 
+Derived from FR001, FR002. The avatar's sprite is facing different left towards right directions.
 
 * **STest20**:  Character_Jump()
 
-Derived from 
+Derived from FR003. The player's avatar is jumped when key 'space' is pressed.
 
 * **STest21**: walkPlayer_Test() 
 
-Derived from 
+Derived from FR001, FR002. The player is being able to walk right and left pressing' and 'a' accordingly.
 
 * **STest22**:  death_Test() 
 
-Derived from 
+Derived from FR006, FR028, FR030, FR031, FR035, FR036. The player's death animation is being played when health reaches 0.
 
 * **STest23**:   waitForHitstun_Test()
 
-Derived from 
+Derived from FR0035, FR0036. The player’s avatar performs hit animation when they get hit by enemies attacks.
 
 * **STest24**:  doubleDashRight_Test()
 
-Derived from 
+Derived from FR007. The player performs dashing facing right when key 'd' is pressed twice simultaneously
 
 * **STest25**:  doubleDashLeft_Test()
 
-Derived from 
+Derived from FR007. The player performs dashing facing left when key 'a' is pressed twice simultaneously
