@@ -260,7 +260,7 @@ Return to pause, hit ESC key again to unpause.
 (Expect Fail, Not implemented)
 
 * **STest2**: Main Menu Navigation Test
-Derived from FR0012, FR0013, FR0014 to test the in game functionality of the menus.
+Derived from FR0012, FR0013, FR0014, FR0016, FR0017 to test the in game functionality of the menus.
 
 Play scenario in unity, press ESC key to open pause menu. 
 Click return to main menu to transition to main menu.
