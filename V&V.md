@@ -14,6 +14,7 @@ The tests that have been created are to verify the correctness and behaviours of
 ### Scripts: BaseEnemy.cs, RobotEnemy.cs
 ### Test File: BaseEnemyTests.cs
 ### Attached Scene: RobotEnemy.unity
+
 * **Test 1**: EnemyTakesDamage_PositiveAmount_HealthUpdated()
 
 Derived from FR0012, FR0013, FR0014 because the player must be able to damage the enemy and the enemy should lose health when it is hit.
@@ -36,7 +37,7 @@ Derived from FR0029, FR0020, FR0021, FR0036, and FR0037. In order for the player
 
 * **Test 6**: PlayerReachesCertainArea_ShouldSpawnEnemy()
 
-Derived from FR0018. 
+Derived from FR0018. Enemies are spawned within player's avatar vision range.
 
 * **Test 7**: EnemyReaches0HP_ShouldShowDeathAnimation()
 
@@ -61,11 +62,11 @@ Derived from FR0026. This was to test if the enemies can spawn so that they will
 
 * **Test 11**: PlayerTakesDamage_PositiveAmount_HealthUpdated()
 
-Derived from FR015, FR0020, and FR021. This was to test if Player health will be updated correctly when player takes damage.
+Derived from FR015, FR0020, and FR021. This was to test if Player health will be updated correctly when the player takes damage.
 
 * **Test 12**: PlayerTakesFatalDamage_isPlayerDeadBoolSetToTrue()
 
-Derived from FR0026. This was to test if the player takes damage that results in health being 0, the player will be set to dead.
+Derived from FR0026. This was to test if the player takes damage that results in health being 0, the player's avatar will be set to die.
 
 * **Test 13**: PlayerTakesDamage_NegativeAmount_HealthShouldNotUpdate()
 
@@ -74,11 +75,11 @@ Derive from FR0015, FR0020, and FR0021. This was to test if Player health will n
 * **Test 14**: 
 PlayerTakesDamage_PostitiveAmount_GreaterThanCurrentHealth_HealthShouldNotGoBelow0()
 
-Derive from FR0015, FR0020, and FR0021. This was to test if player health will force update to 0 if the damage will result in a health below 0.
+Derive from FR0015, FR0020, and FR0021. This was to test if player health will force an update to 0 if the damage will result in a health below 0.
 
 * **Test 15**:  PlayerPicksUpNewWeapon_EquipPickpedUpWeapon()
 
-Derive from FR005, FR007, FR010, and FR0027.  This was to test if player equips the same weapon that was picked up.
+Derive from FR005, FR007, FR010, and FR0027.  This was to test if the player equips the same weapon that was picked up.
 
 * **Test 16**: PlayerInteractsWithItem_GiveFeedback_ApplyItemsModifiers()
 
@@ -86,18 +87,18 @@ Derive from FR005, FR007, FR010, and FR027. This was to test if player interacts
 
 * **Test 17**: PlayerDrinksHealthPotion_AlreadyAtMaxHealth_HealthShouldNotGoAboveMax()
 
-Derive from FR005, FR007, FR010, and FR027. This was to test if player use item that recover health while at max health, the health should stay at maximum value.
+Derive from FR005, FR007, FR010, and FR027. This was to test if the player uses item that recovers health while at max health, the health should stay at the maximum value.
 
 * **Test 18**: PlayerDrinksHealthPotion_IncreasePlayerHealthBySetAmount()
 
-Derive from FR005, FR007, FR010, and FR027. This was to test if player use item that recover health while at low health, the health should increase by amount set by item.
+Derive from FR005, FR007, FR010, and FR027. This was to test if the player uses item that recovers health while at low health, the health should increase by the amount set by item.
 
 * **Test 19**: PlayerPressesButtonToViewPlayerStatus_ShowPlayerStatus()
 
-Derive from FR006, FR007, and FR008. This was to test if Player can view status menu when button is pressed.
+Derive from FR006, FR007, and FR008. This was to test if Player can view status menu when the button is pressed.
 
 * **Test 20**: PlayerPressesButtonToViewItems_ShowItemsScreen()
-Derived from FR006, FR007, and FR008. This was to test if Player can view item menu when button is pressed.
+Derived from FR006, FR007, and FR008. This was to test if Player can view item menu when the button is pressed.
 
 * **Test 21**: PlayerPressesButtonToPerformRangedAttack_PerformRangedAttack()
 
@@ -105,23 +106,23 @@ Derived from  FR 0013. This was to test if Player can perform ranged attack when
 
 * **Test 22**:PlayerPressesButtonsToPerformComboAttack_PerformComboAttack()
 
-Derived from FR 0014. This was to test if Player can perform combination attack when the series of button is pressed.
+Derived from FR 0014. This was to test if Player can perform combination attack when the series of the button is pressed.
 
 * **Test 23**: PlayerReaches0HP_ShowDeathAnimation()
 
-Derived from FR0021, FR0020
+Derived from FR0021, FR0020. Death animation is played when avatar's health reaches to 0.
 
 ***Test24**:PlayerPressesButtonToInteractWithGundamGear_ShowAppropraiteAnimation_AssocatiatedWithInteraction()
 
-Derived from FR0005, FR0007, FR0010, and FR0027.
+Derived from FR0005, FR0007, FR0010, and FR0027. The player should be able to purchase store item when performing a jump in the game.
 
 * **Test 25**:AddPlayerHorizontalMovement() 
 
-Derived from FR0001, FR0002. The player should be able to move in either direction on the x axis
+Derived from FR0001, FR0002. The player should be able to move in either direction on the x-axis.
 
 * **Test 26**: AddPlayerHorizontalMovementBoundaryTest()
 
-Derived from FR0001, FR0002. 
+Derived from FR0001, FR0002. The player should not be able to move out of the boundary (level wall).
 
 * **Test 27**:AddPlayerHorizontalMovementSpeedLimitTest()
 
@@ -195,7 +196,7 @@ Derived from FR0008 and FR009. This was to test if the player can highlight the 
 
 * **Test 44**: showItems_off()
 
-Derived from FR0008 and FR0009. This was to test if the player close the details page of the item.
+Derived from FR0008 and FR0009. This was to test if the player closes the details page of the item.
 
 * **Test 45**: ItemMenuPressed_ShowGearStatus()
 
@@ -216,11 +217,11 @@ Derived from FR0028. Test to display change of orientation when horizontal direc
 
 * **Test 48**: enemyMoveRightTest()
 
-Derived from FR0028. Test to move position of enemy(positive x direction).
+Derived from FR0028. Test to move the position of the enemy(positive x-direction).
 
 * **Test 49**: enemyMoveLeftTest()
 
-Derived from FR0028. Test to move position of enemy(negative x direction).
+Derived from FR0028. Test to move the position of the enemy(negative x-direction).
 
 * **Test 50**: deathTest()
 
@@ -228,15 +229,15 @@ Derived from FR0030, FR0031, FR0032, FR0033. Test enemy death.
 
 * **Test 51**: OnColissionEnter2DTest()
 
-Derived from FR0028, FR0030, FR0031. Test for collision property with player.
+Derived from FR0028, FR0030, FR0031. Test for collision property with the player.
 
 * **Test 52**: waitForHitstunTest()
 
-Derived from FR0028, FR0030, FR0031. Test for hit property against player.
+Derived from FR0028, FR0030, FR0031. Test for hit property against the player.
 
 * **Test 53**: waitForHitstunLTest()
 
-Derived from FR0028, FR0030, FR0031. Test for hit property against player.
+Derived from FR0028, FR0030, FR0031. Test for hit property against the player.
 
 * **Test 54**: AttackTest()
 
@@ -265,7 +266,7 @@ Derived from FR0028, FR0030, FR0031, FR0032. Test update method for boss door.
 
 * **Test 59**: BDOnCollisionEnter2DTest() (BossDoor.OnCollisionEnter2D())
 
-Derived from FR0028, FR0030, FR0031, FR0032. Test for detection method if player is at boss door.
+Derived from FR0028, FR0030, FR0031, FR0032. Test for detection method if the player is at boss door.
 
 * **Test 60**: BTFixedUpdateTest() (BossTrigger.FixedUpdateTest())
 
