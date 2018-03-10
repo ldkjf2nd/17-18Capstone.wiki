@@ -291,8 +291,10 @@ Game must be tested using the unity play game function.
 3. Click play button again to exit scenario.
 4. Repeat 2 and 3 to rest scenario for other tests.
 
+Note: Please expect scenario tests are expected to fail due we are not able to inherit behaviours from MonoBehaviour. 
+
 * **STest1**: Menu navigation Test
-Derived from FR0012, FR0013, FR0014 to test the in game functionality of the menus.
+Derived from FR0012, FR0013, FR0014 to test the in-game functionality of the menus.
 
 Play scenario in unity, press ESC key to open pause menu. 
 Click on item menu to view items. 
