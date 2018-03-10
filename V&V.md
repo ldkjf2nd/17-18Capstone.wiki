@@ -8,7 +8,7 @@ Welcome to the Mech-Apex Zero wiki!
 4. Within Test Runner select EditMode and click Run All.
 
 ## Tests and Requirements.
-The test that have been created are to verify the correctness and behavior of our program with regards to the our requirements document. We are grouping our tests using which component they are testing. We have a player component, an enemy component and a menu component. 
+The tests that have been created are to verify the correctness and behaviours of our program with regards to the requirement document. We are grouping our tests using which component they are testing. We have a player component, an enemy component and a menu component. 
 
 * ## Enemy Component 
 ### Scripts: BaseEnemy.cs, RobotEnemy.cs
@@ -151,13 +151,13 @@ Derived from FR0007. This will test if the player can dash
 
 Derived from FR0022 FR0014. This will test if the player can double attack
 
-* **Test 34**:isDead(). This will test if the player is dead
+* **Test 34**:isDead(). 
 
-Derived from FR0021, FR0020
+Derived from FR0021, FR0020, FR0035, FR0036. This will test if the player is dead
 
 * **Test 35**:boostJump()
 
-Derived from FR0008 FR0003. This will test if the player can boost jump
+Derived from FR0008, FR0003. This will test if the player can boost jump
 
 * **Test 36**:canTripleAtk()
 
@@ -165,7 +165,7 @@ Derived from FR0006 FR0014. This will test if the player can triple attack
 
 * **Test 37**:isCombo()
 
-Derived from FR0014
+Derived from FR0014. This will calculate the damage for enemies according to the player's selected attack performed.
 
 * **Test 38**:playerAttackTest()
 Derived from FR0011. This will test if the player can perform melee attack
@@ -356,7 +356,7 @@ Press right mouse button(control subject to change) and observe the attack anima
 (Expect fail, not implemented)
 
 * **STest9**: Player Level Test
-Derived from FR0018, FR0019 to test the player can play a game level.
+Derived from FR0018, FR0019, FR0024, FR0025 to test the player can play a game level.
 
 Play Scenario in unity.
 Progress the level by heading towards the right.
