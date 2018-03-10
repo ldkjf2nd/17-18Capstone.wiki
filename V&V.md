@@ -167,35 +167,80 @@ Derived from FR0006 FR0014. This will test if the player can triple attack
 
 Derived from FR0014
 
+* **Test 38**:playerAttackTest()
+Derived from FR0011. This will test if the player can perform melee attack
+
+* **Test 39**:rangeAttackTest()
+Derived from FR0012. This will test if the player can perform ranged attack
+
+* **Test 40**:useItemTest()
+Derived from FR0005, FR0009, FR0010. This will test if the player can interact with items.
+
 * ## Item Component
 ### Scripts: ItemMenu.cs
 ### Test File: ItemMenuTest.cs
 ### Attached Scene: N/A
 
-* **Test 38**: ItemMenu_open()
+* **Test 41**: ItemMenu_open()
 
 Derived from FR0008. In order to view the item menu.
 
-* **Test 39**: ItemMenu_close()
+* **Test 42**: ItemMenu_close()
 
 Derived from FR0008. In order to close the item menu
 
-* **Test 40**: showItems_on()
+* **Test 43**: showItems_on()
 
 Derived from FR0008 and FR009. This was to test if the player can highlight the item and check the details of the item.
 
-* **Test 41**: showItems_off()
+* **Test 44**: showItems_off()
 
 Derived from FR0008 and FR0009. This was to test if the player close the details page of the item.
 
-* **Test 42**: ItemMenuPressed_ShowGearStatus()
+* **Test 45**: ItemMenuPressed_ShowGearStatus()
 
 Derived from FR0007. In order to display gear status.
 
-* **Test 43**: ItemMenuPressed_ShowAvatarStatus()
+* **Test 46**: ItemMenuPressed_ShowAvatarStatus()
 
 Derived from FR0006. In order to display avatar’s status.
 
+* ## Enemy Component
+### Scripts: EnemyController.cs
+### Test File: EnemyControllerTest.cs
+### Attached Scene: N/A
+
+* **Test 47**: flipTest()
+
+Derived from FR0028. Test to display change of orientation when horizontal direction changes.
+
+* **Test 48**: enemyMoveRightTest()
+
+Derived from FR0028. Test to move position of enemy(positive x direction).
+
+* **Test 49**: enemyMoveLeftTest()
+
+Derived from FR0028. Test to move position of enemy(negative x direction).
+
+* **Test 50**: deathTest()
+
+Derived from FR0030, FR0031, FR0032, FR0033. Test enemy death.
+
+* **Test 51**: OnColissionEnter2DTest()
+
+Derived from FR0028, FR0030, FR0031. Test for collision property with player.
+
+* **Test 52**: waitForHitstunTest()
+
+Derived from FR0028, FR0030, FR0031. Test for hit property against player.
+
+* **Test 53**: waitForHitstunLTest()
+
+Derived from FR0028, FR0030, FR0031. Test for hit property against player.
+
+* **Test 54**: AttackTest()
+
+Derived from FR0028. Test for attack player.
 
 ## **How To Run V&V tests (Scenario Tests)** 
 Game must be tested using the unity play game function. 
