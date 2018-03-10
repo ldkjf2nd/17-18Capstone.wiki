@@ -5,7 +5,7 @@ Welcome to the Mech-Apex Zero wiki!
 2. Open Unity and on the launch screen navigate to 'In the Cloud'.
 2. Open 'Chicken and Sausage Capstone Project'.
 3. Open up Test Runner using Windows-> Test-runner 
-4. Within Test Runner select PlayMode and click Run All.
+4. Within Test Runner select EditMode and click Run All.
 
 ## Tests and Requirements.
 The test that have been created are to verify the correctness and behavior of our program with regards to the our requirements document. We are grouping our tests using which component they are testing. We have a player component, an enemy component and a menu component. 
