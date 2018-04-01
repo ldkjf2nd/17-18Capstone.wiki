@@ -45,7 +45,11 @@
 ### health.cs
 ### HomingShot.cs
 ### OptionsBehaviour.cs
+- Functions of settings menu in pause menu: resolution change, full screen, and volume.
+- 
 ### PauseScript.cs
+- Pause trigger and time scale functions to pause game and activate pause menu in levels.
+- FR015, FR016 Must be able to pause and unpause game.
 ### playerCanvas.cs
 ### PlayerController.cs
 ### RelativePositioning.cs
