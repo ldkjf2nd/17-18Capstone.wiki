@@ -61,10 +61,18 @@
 - Contains function for taking input of keys and controlling character actions.
 - Contains function for adjusting character stat upon interacting with items, enemies, or hazards
 - Contains functions for controlling character animation.
+- FR001, FR002, FR003, FR004, FR005, FR011, FR012, FR013, FR014, FR021, FR035
 
 ### RelativePositioning.cs
+
 ### RepairKit.cs
+
+
 ### repairTrigger.cs
+- Repair kit as an item in shop menu
+- Contains cost collision detection
+- FR005, FR008, FR009, FR010
+
 ### RollingController.cs
 ### RollingDudeSpawnner.cs
 ### Shoot.cs
