@@ -27,6 +27,7 @@
 
 ### BossDoor.cs
 
+
 ### ArmourTrigger.cs
 
 ### BossEntranceTrigger.cs
@@ -36,6 +37,8 @@
 ### DialogueManager.cs
 ### DialogueTrigger.cs
 ### EnemyController.cs
+- Functions of enemy characters
+- Controls enemy AI, 
 ### EnemyDummyController.cs
 ### Fading.cs
 ### fireDinoController.cs
@@ -66,7 +69,9 @@
 ### RelativePositioning.cs
 
 ### RepairKit.cs
-
+- Repair kit as an item
+- contains collision detection function
+- FR005, FR008, FR009, FR010
 
 ### repairTrigger.cs
 - Repair kit as an item in shop menu
