@@ -1,12 +1,5 @@
 ### This page is the road map for the implementation of the project that displays the relevance between code and requrements.
 
-### ShopManager.cs 
-- Manages avatar's interaction with the shop. Purchase item, calculate cost and update status etc. 
-- FR005 After picking up an item ensure that the attributes that the items modify are accurate.
-
-### ShopTrigger.cs
-- Detect avatar's position, triggers the shop within the certain range.
-- FR008 The player is able to view the item's so they can purchase.
 
 ### Health.cs
 - Keep track of the health value. Remove health when damaged, add health when using healing items.
@@ -99,9 +92,11 @@
 ### ShopManager.cs
 - Functions for the shop UI and menu items
 - Controls the transition of panels in shop UI
+- FR005 After picking up an item ensure that the attributes that the items modify are accurate.
 
 ### shopTrigger.cs
 - Activation trigger for shop UI. Activates when player's distance to the shop is within threshold.
+- FR008 The player is able to view the item's so they can purchase.
 
 ### SoundManagerScript.cs
 - Script for controlling the playing of in game sounds.
