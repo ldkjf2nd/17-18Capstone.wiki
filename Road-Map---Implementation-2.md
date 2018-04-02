@@ -45,8 +45,18 @@
 ### EnemyDummyController.cs
 ### Fading.cs
 ### fireDinoController.cs
+- Main script regarding the behaviour of "fireDino" boss
+- Contains move patterns, hitbox/collision detection, animation control of the enemy.
+- FR017, FR019, FR021, FR028, FR030, FR031, FR032, FR035, FR036
+
 ### flameShot.cs
+- Functions of collision detection and behaviour of "flameShot" projectile attack of "fireDino" boss.
+
 ### GameManager.cs
+- Main controller of player character functions, camera, UI canvas, and sound manager
+- Holds separate abstract components under one object.
+- Contains functions for activation of player control, player death, player revive, etc.
+
 ### health.cs
 ### HomingShot.cs
 ### OptionsBehaviour.cs
