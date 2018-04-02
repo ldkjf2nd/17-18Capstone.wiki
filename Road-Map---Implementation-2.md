@@ -36,12 +36,14 @@
 ### BossEntranceTrigger.cs
 
 ### cameraScript.cs
+- Script for camera movement and offset.
 
 ### DialogueManager.cs
 ### DialogueTrigger.cs
 ### EnemyController.cs
 - Functions of enemy characters
 - Controls enemy AI, 
+
 ### EnemyDummyController.cs
 ### Fading.cs
 ### fireDinoController.cs
@@ -58,7 +60,11 @@
 - Contains functions for activation of player control, player death, player revive, etc.
 
 ### health.cs
+
+
 ### HomingShot.cs
+
+
 ### OptionsBehaviour.cs
 - Functions of settings menu in pause menu: resolution change, full screen, and volume.
 - FR025, FR026 Player can pause game to modify settings.
@@ -117,4 +123,7 @@
 ### Spike.cs
 - Functions of collision detection and behaviour of spike environmental hazard
 
-### sowrdTrigger.cs 
+### swordTrigger.cs 
+- Attack upgrade as an item
+- contains collision detection function
+- FR005, FR008, FR009, FR010
