@@ -1,7 +1,4 @@
-
-![Scenes with Scripts](https://s18.postimg.org/ph8792h9l/image.png)
-
-
+### This page is the road map for the implementation of the project that displays the relevance between code and requrements.
 
 ### ShopManager.cs 
 - Manages avatar's interaction with the shop. Purchase item, calculate cost and update status etc. 
