@@ -1,5 +1,15 @@
 ### This page is the road map for the implementation of the project that displays the relevance between code and requrements.
 
+### Asset Locations:
+- Animatino Clips & controllers: Assets/Animations. Animations for specific characters within respective folders.
+- Music: Assets/Music. Music used for background music of menus and levels.
+- Prefabs: Assets/Prefabs. Containing sub folders of Characters, Effects, Environment, Essentials, Hazards, Items, Shots, Text, UI. Each containing prefabs of respective types.
+- Scenes: Asset/Scenes. Containing sub folders of Levels, Menu, Trial, Tutorial, each containing scenes for respective purpose. (Trial for testing new mechanics before implementation.)
+- Scripts: Asset/Scripts. Contains scripts used by objects.
+- Sound Effects: Asset/SoundEffects. Contains sound affects of character interactions and UI.
+- Sprites: Asset/Sprites. Contains sprite sheets to be used for this project.
+- Textures: Asset/Textures. Contains texture files for UI.
+
 
 ### Health.cs
 - Keep track of the health value. Remove health when damaged, add health when using healing items.
