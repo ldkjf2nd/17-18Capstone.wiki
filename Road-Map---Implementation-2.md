@@ -13,10 +13,6 @@
 - FR009 System must be able to calculate and display avatar's current attributes modified by the used items.
 - F014, FR019 System must be able to calculate the damage from enemies and obstacles.
 
-### Fading.cs
-- 
--
-
 ### BossTrigger.cs
 - Detects player's position and Boss position. Check if the entrance door is open or not, play the dialogues and etc.
 
@@ -36,7 +32,9 @@
 - Script for camera movement and offset.
 
 ### DialogueManager.cs
+-Manages all dialogue within the game 
 ### DialogueTrigger.cs
+-A script attached to object to start dialogues 
 ### EnemyController.cs
 - Functions of enemy characters
 - Controls enemy AI, 
