@@ -19,16 +19,13 @@
 ### BossEntranceTrigger.cs
 - This script is attached to the first door in the boss walkway it creates a respawn point and silences the background music in the script.
 
-
 ### BossDoor.cs
-
+- This script opens a regular door within the level and creates a re spawn point.
 
 ### ArmourTrigger.cs
 - Armour upgrade as an item
 - contains collision detection function
 - FR005, FR008, FR009, FR010
-
-### BossEntranceTrigger.cs
 
 ### cameraScript.cs
 - Script for camera movement and offset.
@@ -41,8 +38,6 @@
 - Functions of enemy characters
 - Controls enemy AI, 
 
-### EnemyDummyController.cs
-### Fading.cs
 ### fireDinoController.cs
 - Main script regarding the behaviour of "fireDino" boss
 - Contains move patterns, hitbox/collision detection, animation control of the enemy.
@@ -56,11 +51,9 @@
 - Holds separate abstract components under one object.
 - Contains functions for activation of player control, player death, player revive, etc.
 
-### health.cs
-
-
 ### HomingShot.cs
-
+-A script attached to one any projectile that will follow the player's position.
+-Fire Dino when attached to the wall shoots projectiles that require it
 
 ### OptionsBehaviour.cs
 - Functions of settings menu in pause menu: resolution change, full screen, and volume.
