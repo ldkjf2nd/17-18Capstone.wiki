@@ -22,7 +22,6 @@
 
 ### BossTrigger.cs
 - Detects player's position and Boss position. Check if the entrance door is open or not, play the dialogues and etc.
-- 
 
 ### BossEntranceTrigger.cs
 
@@ -46,12 +45,23 @@
 ### HomingShot.cs
 ### OptionsBehaviour.cs
 - Functions of settings menu in pause menu: resolution change, full screen, and volume.
-- 
+- FR025, FR026 Player can pause game to modify settings.
+
 ### PauseScript.cs
 - Pause trigger and time scale functions to pause game and activate pause menu in levels.
 - FR015, FR016 Must be able to pause and unpause game.
+- FR022 able to return to main menu
+
 ### playerCanvas.cs
+- Holder for player stat UI objects
+- FR006, FR007, FR008, FR009, FR010 Must be able to see character status accurately in game
+
 ### PlayerController.cs
+- Main script for functions regarding the player controlled character/avatar
+- Contains function for taking input of keys and controlling character actions.
+- Contains function for adjusting character stat upon interacting with items, enemies, or hazards
+- Contains functions for controlling character animation.
+
 ### RelativePositioning.cs
 ### RepairKit.cs
 ### repairTrigger.cs
