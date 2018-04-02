@@ -29,6 +29,9 @@
 
 
 ### ArmourTrigger.cs
+- Armour upgrade as an item
+- contains collision detection function
+- FR005, FR008, FR009, FR010
 
 ### BossEntranceTrigger.cs
 
@@ -79,10 +82,29 @@
 - FR005, FR008, FR009, FR010
 
 ### RollingController.cs
+- Functions for AI of Rolling enemy
+
 ### RollingDudeSpawnner.cs
+- Functions for the spawn source of Rolling enemy
+
 ### Shoot.cs
+- Functions for instantiating bullets for ranged attacks
+- Contains prefab instantiating offsets, and destruction of prefab
+- FR012 Perform ranged attacks
+
 ### ShopManager.cs
+- Functions for the shop UI and menu items
+- Controls the transition of panels in shop UI
+
 ### shopTrigger.cs
+- Activation trigger for shop UI. Activates when player's distance to the shop is within threshold.
+
 ### SoundManagerScript.cs
+- Script for controlling the playing of in game sounds.
+- Controls the playback of different sound effects from actions and interactions.
+- Controls the transition of different sound tracks between each scene.
+
 ### Spike.cs
+- Functions of collision detection and behaviour of spike environmental hazard
+
 ### sowrdTrigger.cs 
