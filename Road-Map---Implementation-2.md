@@ -85,8 +85,6 @@
 - Contains functions for controlling character animation.
 - FR001, FR002, FR003, FR004, FR005, FR011, FR012, FR013, FR014, FR021, FR035
 
-### RelativePositioning.cs
-
 ### RepairKit.cs
 - Repair kit as an item
 - contains collision detection function
