@@ -17,6 +17,8 @@
 - Detects player's position and Boss position. Check if the entrance door is open or not, play the dialogues and etc.
 
 ### BossEntranceTrigger.cs
+- This script is attached to the first door in the boss walkway it creates a respawn point and silences the background music in the script.
+
 
 ### BossDoor.cs
 
